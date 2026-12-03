@@ -22,3 +22,9 @@ python appFlask.py
 ```
 
 Acesse http://127.0.0.1:8000/ no navegador.
+
+## Login de teste
+- Usuário: `admin`
+- Senha: `ifro`
+
+Credenciais inválidas exibem mensagens `flash` e redirecionam para `/login`.
