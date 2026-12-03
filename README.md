@@ -3,7 +3,7 @@
 Projeto da disciplina de Desenvolvimento Web - atividade ANP (GitHub).
 
 ## Estrutura
-- `alpha.py` - aplicação Flask principal (versão aula 07, templates de `t_templates/`)
+- `appFlask.py` - aplicação Flask principal (versão aula 07, templates de `t_templates/`)
 - `Templates/` - versão da aula 06 (sem herança de template)
 - `t_templates/` - versão da aula 07 com herança de template (`base.html`)
 - `static/` - arquivos estáticos (css, js, img)
@@ -12,9 +12,13 @@ Projeto da disciplina de Desenvolvimento Web - atividade ANP (GitHub).
 ## Branches
 - `main` - versões das aulas 04 a 07 (commits incrementais)
 - `aula6` - versão que utiliza a pasta `Templates` (aula 06)
+- `aula07` - versão final da aula 07
 
 ## Como executar
 ```
 ambvirtu\Scripts\activate
-python alpha.py
+pip install -r requirements.txt
+python appFlask.py
 ```
+
+Acesse http://127.0.0.1:8000/ no navegador.
